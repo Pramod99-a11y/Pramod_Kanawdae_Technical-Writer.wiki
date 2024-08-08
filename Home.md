@@ -11,6 +11,9 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+
+![](https://github.com/Pramod99-a11y/Pramod_Kanawdae_Technical-Writer/blob/main/download.jfif)
+
 ## Heading 2
 
 ### This is a long title for a place to link to
