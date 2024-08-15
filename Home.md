@@ -20,11 +20,4 @@ Here is my text.
         </a>
 </div>
 
-
 ## Heading 2
-
-
-
-
-### This is a long title for a place to link to
-[Pramod Kanawade](mailto:kanawadepramod98@gmail.com)
